@@ -7,6 +7,8 @@ When: Friday March 22nd, before the IETF hackathon
 
 Location: IETF hotel, Prague (room TBD)
 
+Registration: https://goo.gl/forms/uiDqNgqg1yKzhxq23
+
 Current list of proposed topics for discussion:
 
 * Edge and IoT
