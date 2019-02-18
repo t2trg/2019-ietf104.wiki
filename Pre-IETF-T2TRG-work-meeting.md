@@ -9,7 +9,8 @@ Location: IETF hotel, Prague (room TBD)
 
 Registration: https://goo.gl/forms/uiDqNgqg1yKzhxq23
 
-The meeting is free of cost (and therefore of coffee, unfortunately). We encourage to register using the form above to help planning with the logistics.
+The meeting is free of cost (and therefore of coffee, unfortunately). 
+We encourage to register using the form above to help planning with the logistics.
 
 Current list of proposed topics for discussion:
 
