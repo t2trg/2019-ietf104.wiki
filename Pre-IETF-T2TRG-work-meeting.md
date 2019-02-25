@@ -16,7 +16,7 @@ When: Friday March 22nd, before the IETF hackathon
 | 18:30   | **Meeting ends**|
 | 19:30   | Social gathering (TBD) |
 
-Location: IETF hotel, Prague (room TBD)
+Location: IETF hotel, Prague. Room: Istanbul
 
 Registration: https://goo.gl/forms/uiDqNgqg1yKzhxq23
 
