@@ -5,7 +5,7 @@ When: Friday March 22nd, before the IETF hackathon
 | 9:30    | Welcome and intro |
 |         | **Morning discussion sessions** |
 | 9:45    | Data model component re-usability |
-| 10:15   | CoRAL intro & CoRAL Reef |
+| 10:15   | CoRAL warm-up & CoRAL Reef |
 | 11:00   | break     |
 | 11:15   | Using CoRAL to enable more use of hypermedia for IoT |
 | 12:45   | Lunch |
@@ -27,4 +27,8 @@ If you would like to discuss also other topics, please let [chairs](mailto:t2trg
 
 ## Agenda details
 
-TBD
+### Data model component re-usability
+
+Re-usability is useful for data models because it saves effort when creating new models, enables re-use of tools and processes, facilitates interoperability, etc. When designing or evolving a data model, how can we achieve "best" re-usability?
+
+https://github.com/t2trg/wishi/wiki/NOTE:-Data-model-component-reusability
