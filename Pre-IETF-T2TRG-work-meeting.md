@@ -1,20 +1,21 @@
 When: Friday March 22nd, before the IETF hackathon 
 
-| time    | agenda   |
-|---------|----------|
-| 9:30    | Welcome and intro |
-|         | **Morning discussion sessions** |
-| 9:45    | Data model component re-usability |
-| 10:15   | CoRAL warm-up & CoRAL Reef |
-| 11:00   | break     |
-| 11:15   | Using CoRAL to enable more use of hypermedia for IoT |
+| time    | agenda   | who |
+|---------|----------|-----|
+| 9:30    | Welcome and intro | Chairs |
+|         | **Morning discussion sessions** | 
+| 9:45    | Data model component re-usability | Ari Keränen |
+| 10:15   | CoRAL warm-up & CoRAL Reef | Klaus Hartke |
+| 11:00   | break |
+| 11:15   | Using CoRAL to enable more use of hypermedia for IoT | Klaus Hartke |
 | 12:45   | Lunch |
-| 13:45   | Afternoon plenary & breakouts |
-|         | Next steps on IoT Security |
-|         | Edge and IoT |
-| 18:10   | Conclusions and way forward |
-| 18:30   | **Meeting ends**|
-| 19:30   | Social gathering (TBD) |
+| 13:45   | Afternoon plenary & breakouts |  |
+|         | Planning deliverables on IoT Security | All |
+|         | Edge and IoT | Matthias Kovatsch |
+| 16:00   | Hackmd session  | All |
+| 18:10   | Conclusions and way forward | Chairs |
+| 18:30   | **Meeting ends**|  |
+| 19:30   | Social gathering (TBD) | All |
 
 Location: IETF hotel, Prague. Room: Istanbul
 
