@@ -31,4 +31,5 @@ If you would like to discuss also other topics, please let [chairs](mailto:t2trg
 
 Re-usability is useful for data models because it saves effort when creating new models, enables re-use of tools and processes, facilitates interoperability, etc. When designing or evolving a data model, how can we achieve "best" re-usability?
 
-https://github.com/t2trg/wishi/wiki/NOTE:-Data-model-component-reusability
+References:
+* [WISHI note on data model component re-usability](https://github.com/t2trg/wishi/wiki/NOTE:-Data-model-component-reusability)
