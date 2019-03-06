@@ -4,14 +4,14 @@ When: Friday March 22nd, before the IETF hackathon
 |---------|----------|
 | 9:30    | Welcome and intro |
 |         | **Morning discussion sessions** |
-| 9:45    | CoRAL/CoRAL Reef |
-| 10:30   | Edge and IoT     |
-| 11:15   | break     |
-| 11:30   | Data model component re-usability |
-| 12:00   | Next steps on IoT Security |
-| 12:30   | Lunch |
-| 13:30   | Afternoon plenary & breakouts |
-|         | TBD |
+| 9:45    | Data model component re-usability |
+| 10:15   | CoRAL intro & CoRAL Reef |
+| 11:00   | break     |
+| 11:15   | Using CoRAL to enable more use of hypermedia for IoT |
+| 12:45   | Lunch |
+| 13:45   | Afternoon plenary & breakouts |
+|         | Next steps on IoT Security |
+|         | Edge and IoT |
 | 18:10   | Conclusions and way forward |
 | 18:30   | **Meeting ends**|
 | 19:30   | Social gathering (TBD) |
