@@ -24,3 +24,7 @@ The meeting is free of cost (and therefore of coffee, unfortunately).
 We encourage to register using the form above to help planning with the logistics.
 
 If you would like to discuss also other topics, please let [chairs](mailto:t2trg-chairs@ietf.org) know.
+
+## Agenda details
+
+TBD
