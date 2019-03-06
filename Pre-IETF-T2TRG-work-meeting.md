@@ -12,7 +12,7 @@ When: Friday March 22nd, before the IETF hackathon
 | 13:45   | Afternoon plenary & breakouts |  |
 |         | Planning deliverables on IoT Security | All |
 |         | Edge and IoT | Matthias Kovatsch |
-| 16:00   | Hackmd session  | All |
+| 16:00   | Hackmd sessions  | All |
 | 18:10   | Conclusions and way forward | Chairs |
 | 18:30   | **Meeting ends**|  |
 | 19:30   | Social gathering (TBD) | All |
