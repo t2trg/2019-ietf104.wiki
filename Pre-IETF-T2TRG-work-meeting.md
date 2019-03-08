@@ -34,3 +34,19 @@ Re-usability is useful for data models because it saves effort when creating new
 
 References:
 * [WISHI note on data model component re-usability](https://github.com/t2trg/wishi/wiki/NOTE:-Data-model-component-reusability)
+
+### Edge and IoT
+
+Edge Computing has been discussed in T2TRG for a while, but so far could not converge to a concrete _group_ activity.
+Partly this is due to the wide scope, and hence spread across different IETF communities (e.g., [BEC](https://www.ietf.org/mailman/listinfo/bec) and the recently formed [COINRG](https://datatracker.ietf.org/rg/coinrg/about/)), but also other organizations such as [IIC](https://www.iiconsortium.org/wc-technology.htm) or [EdgeXFoundry](https://www.edgexfoundry.org/).
+
+Questions:
+* Can we define a Thing-centric view on Edge Computing to form a concrete T2TRG activity?
+* Do we have enough people to form a concrete T2TRG activity?
+* How is our relation to COINRG, which is more themed around the Serverless Computing idea?
+
+As a quick refresher:
+* [Breakout on Edge Computing](https://github.com/t2trg/2017-ietf98/blob/master/slides/T2TRGEdgeComputing.pdf) at IETF 98 in Chicago
+* [Compiled results](https://datatracker.ietf.org/meeting/99/materials/slides-99-t2trg-edge-computing-summary-of-chicago-discussion-and-ideas-for-next-steps/) at IETF 99 in Prague
+* [Survey and gap analysis](https://datatracker.ietf.org/meeting/100/materials/slides-100-t2trg-iot-edge-computing-survey-and-gap-analysis-00) and [BEC problem statement](https://datatracker.ietf.org/meeting/100/materials/slides-100-t2trg-problem-statement-of-edge-computing-beyond-access-network-for-industrial-iot-00) ("Beyond Edge Computing" from an operator view) at IETF 100 in Singapore
+* [Use cases](https://datatracker.ietf.org/doc/draft-hong-iot-edge-computing/), [engineering items vs research topics](https://datatracker.ietf.org/doc/draft-nordmark-t2trg-computing-edge/), and [COIN meeting](https://trac.ietf.org/trac/irtf/wiki/coin#InitialMeeting:IETF103Bangkok10am-12pmroomBoromphimarn3) at IETF 103 in Bangkok
