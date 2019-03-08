@@ -50,3 +50,7 @@ As a quick refresher:
 * [Compiled results](https://datatracker.ietf.org/meeting/99/materials/slides-99-t2trg-edge-computing-summary-of-chicago-discussion-and-ideas-for-next-steps/) at IETF 99 in Prague
 * [Survey and gap analysis](https://datatracker.ietf.org/meeting/100/materials/slides-100-t2trg-iot-edge-computing-survey-and-gap-analysis-00) and [BEC problem statement](https://datatracker.ietf.org/meeting/100/materials/slides-100-t2trg-problem-statement-of-edge-computing-beyond-access-network-for-industrial-iot-00) ("Beyond Edge Computing" from an operator view) at IETF 100 in Singapore
 * [Use cases](https://datatracker.ietf.org/doc/draft-hong-iot-edge-computing/), [engineering items vs research topics](https://datatracker.ietf.org/doc/draft-nordmark-t2trg-computing-edge/), and [COIN meeting](https://trac.ietf.org/trac/irtf/wiki/coin#InitialMeeting:IETF103Bangkok10am-12pmroomBoromphimarn3) at IETF 103 in Bangkok
+
+### Hackmd sessions
+
+Drafting and writing contributions together, for example with [hacmd.io](https://hackmd.io/).
