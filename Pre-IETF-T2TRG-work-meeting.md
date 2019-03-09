@@ -1,6 +1,6 @@
 When: Friday March 22nd, before the IETF hackathon 
 
-Location: IETF hotel, Prague. Room: Istanbul
+Location: IETF hotel, Prague. Room: [Istanbul](https://datatracker.ietf.org/meeting/104/floor-plan#lobby)
 
 Register here: https://goo.gl/forms/uiDqNgqg1yKzhxq23
 
