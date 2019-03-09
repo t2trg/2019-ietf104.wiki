@@ -11,8 +11,8 @@ When: Friday March 22nd, before the IETF hackathon
 | 12:45   | Lunch |
 | 13:45   | Afternoon plenary & breakouts |  |
 |         | Planning deliverables on IoT Security | All |
-|         | Edge and IoT | Matthias Kovatsch |
-| 16:00   | Hackmd sessions  | All |
+|         | [Edge and IoT](#edge-and-iot) | Matthias Kovatsch |
+| 16:00   | [Hackmd sessions](#hackmd-sessions)  | All |
 | 18:10   | Conclusions and way forward | Chairs |
 | 18:30   | **Meeting ends**|  |
 | 19:30   | Social gathering (TBD) | All |
@@ -34,6 +34,12 @@ Re-usability is useful for data models because it saves effort when creating new
 
 References:
 * [WISHI note on data model component re-usability](https://github.com/t2trg/wishi/wiki/NOTE:-Data-model-component-reusability)
+
+### CoRAL warm-up & CoRAL Reef
+
+References:
+* [draft-hartke-t2trg-coral](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
+* [draft-hartke-t2trg-coral-reef](https://tools.ietf.org/html/draft-hartke-t2trg-coral-reef)
 
 ### Edge and IoT
 
