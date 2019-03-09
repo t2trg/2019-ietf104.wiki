@@ -1,5 +1,14 @@
 When: Friday March 22nd, before the IETF hackathon 
 
+Location: IETF hotel, Prague. Room: Istanbul
+
+Register here: https://goo.gl/forms/uiDqNgqg1yKzhxq23
+
+The meeting is free of cost (and therefore of coffee, unfortunately). 
+We encourage to register using the form above to help planning with the logistics.
+
+## Agenda
+
 | time    | agenda   | who |
 |---------|----------|-----|
 | 9:30    | Welcome and intro | Chairs |
@@ -17,14 +26,7 @@ When: Friday March 22nd, before the IETF hackathon
 | 18:30   | **Meeting ends**|  |
 | 19:30   | Social gathering (TBD) | All |
 
-Location: IETF hotel, Prague. Room: Istanbul
-
-Registration: https://goo.gl/forms/uiDqNgqg1yKzhxq23
-
-The meeting is free of cost (and therefore of coffee, unfortunately). 
-We encourage to register using the form above to help planning with the logistics.
-
-If you would like to discuss also other topics, please let [chairs](mailto:t2trg-chairs@ietf.org) know.
+If you would like to discuss also other topics, please let the [chairs](mailto:t2trg-chairs@ietf.org) know.
 
 ## Agenda details
 
