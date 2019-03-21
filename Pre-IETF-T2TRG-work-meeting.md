@@ -39,6 +39,18 @@ References:
 
 ### CoRAL warm-up & CoRAL Reef
 
+CoRAL is a concise format for hypermedia objects that is of interest in IoT.
+It has been discussed in T2TRG and is a candidate for adoption in
+CoRE.
+To validate and further develop the format, it is useful to develop
+examples and evaluate whether the objectives of CoRAL are attained in
+these examples.  As a side effect, participants will become more
+familiar with CoRAL.
+After some initial warmup phase, we want to focus on the use of CoRAL
+in CoRE [Resource Directory][] ("CoRAL Reef").
+
+[Resource Directory]: https://tools.ietf.org/html/draft-ietf-core-resource-directory-20.txt
+
 References:
 * [draft-hartke-t2trg-coral](https://tools.ietf.org/html/draft-hartke-t2trg-coral)
 * [draft-hartke-t2trg-coral-reef](https://tools.ietf.org/html/draft-hartke-t2trg-coral-reef)
