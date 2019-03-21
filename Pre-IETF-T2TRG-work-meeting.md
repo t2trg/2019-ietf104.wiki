@@ -61,4 +61,4 @@ As a quick refresher:
 
 ### Hackmd sessions
 
-Drafting and writing contributions together, for example with [hacmd.io](https://hackmd.io/).
+Drafting and writing contributions together, for example with [hackmd.io](https://hackmd.io/).
