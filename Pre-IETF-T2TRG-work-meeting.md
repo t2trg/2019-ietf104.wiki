@@ -2,6 +2,8 @@ When: Friday March 22nd, before the IETF hackathon
 
 Location: IETF hotel, Prague. Room: [Istanbul](https://datatracker.ietf.org/meeting/104/floor-plan#lobby)
 
+Remote participation with [Webex](https://ietf.webex.com/ietf/j.php?MTID=m21c11d11b9d03abae7703476d15866bc).
+
 Register here: https://goo.gl/forms/uiDqNgqg1yKzhxq23
 
 The meeting is free of cost (and therefore of coffee, unfortunately). 
